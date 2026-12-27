@@ -9,8 +9,8 @@ application:
 services:
   ech0:
     #sn0wl1n/ech0:v2.9.6
-    # upstream: docker.io/sn0wl1n/ech0:v6.0.1
-    image: registry.lazycat.cloud/czyt/sn0wl1n/ech0:6d0d26beffa91b88
+    # upstream: docker.io/sn0wl1n/ech0:v6.1.0
+    image: registry.lazycat.cloud/czyt/sn0wl1n/ech0:af9f0c4b3b763a02
     binds:
       - /lzcapp/var/data:/app/data
     environment:
